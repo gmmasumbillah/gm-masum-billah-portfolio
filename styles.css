@@ -133,7 +133,7 @@ img{max-width:100%;display:block}
 .hero-name .line{display:block;overflow:hidden;padding-bottom:.06em;margin-bottom:-.06em}
 .hero-name .char{display:inline-block;transform:translateY(110%) rotate(4deg);animation:charUp .9s cubic-bezier(.2,.8,.2,1) forwards}
 @keyframes charUp{to{transform:translateY(0) rotate(0)}}
-.line-solid{background:linear-gradient(180deg,#fff 30%,#b9d9ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.line-solid{color:#f4f9ff;text-shadow:0 0 42px rgba(185,217,255,.28)}
 .line-outline{color:transparent;-webkit-text-stroke:2px var(--cyan);text-shadow:0 0 42px rgba(34,211,238,.25)}
 .line-outline .char{background:none}
 .hero-role{
