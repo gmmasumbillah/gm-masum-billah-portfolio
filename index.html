@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GM Masum Billah — Network Engineer, Network Monitoring Center (NMC)</title>
+<meta name="description" content="GM Masum Billah is a Network Engineer at the Network Monitoring Center (NMC), Link3 Technologies, Dhaka — ISP operations, network monitoring & troubleshooting, and teaching networking in Bangla.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Noto+Sans+Bengali:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2304070f'/%3E%3Ccircle cx='20' cy='44' r='5' fill='%2322d3ee'/%3E%3Ccircle cx='44' cy='20' r='5' fill='%23a3e635'/%3E%3Ccircle cx='46' cy='46' r='4' fill='%2322d3ee'/%3E%3Cpath d='M24 41 L40 24 M25 45 L42 46 M44 25 L45 42' stroke='%2322d3ee' stroke-width='2.5'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#top" aria-label="GM Masum Billah — home">
+    <span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span class="logo-text">GM&nbsp;MASUM<em>.BILLAH</em></span>
+  </a>
+  <nav class="nav-links" aria-label="Primary">
+    <a href="#about"><span>01</span>About</a>
+    <a href="#experience"><span>02</span>Experience</a>
+    <a href="#skills"><span>03</span>Skills</a>
+    <a href="#projects"><span>04</span>Projects</a>
+  </nav>
+  <a class="nav-cta" href="#contact">Let's Connect
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+  <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+</header>
+<div class="mobile-nav" id="mobileNav">
+  <a href="#about"><span>01</span>About</a>
+  <a href="#experience"><span>02</span>Experience</a>
+  <a href="#skills"><span>03</span>Skills</a>
+  <a href="#projects"><span>04</span>Projects</a>
+  <a href="#contact"><span>05</span>Contact</a>
+</div>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <canvas id="topoCanvas" aria-hidden="true"></canvas>
+    <div class="hero-grid-overlay" aria-hidden="true"></div>
+    <div class="hero-glow hero-glow-a" aria-hidden="true"></div>
+    <div class="hero-glow hero-glow-b" aria-hidden="true"></div>
+
+    <div class="hero-inner">
+      <div class="hero-main">
+        <p class="status-pill reveal-hero" style="--d:.05s">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          Network Monitoring Center (NMC) — Link3 Technologies
+        </p>
+
+        <h1 class="hero-name" aria-label="GM Masum Billah">
+          <span class="line line-solid" data-split>GM MASUM</span>
+          <span class="line line-outline" data-split>BILLAH</span>
+        </h1>
+
+        <p class="hero-role reveal-hero" style="--d:.55s">
+          Network Engineer <span class="role-sep">/</span> ISP Operations
+          <span class="role-sep">/</span> Monitoring &amp; Troubleshooting
+        </p>
+
+        <p class="hero-intro reveal-hero" style="--d:.7s">
+          I keep people connected. From the Network Monitoring Center in Dhaka,
+          I watch over ISP operations, hunt down faults, and teach networking
+          in Bangla — one episode at a time.
+        </p>
+
+        <div class="hero-actions reveal-hero" style="--d:.85s">
+          <a class="btn btn-primary magnetic" href="#experience">View Experience
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn-ghost magnetic" href="https://www.linkedin.com/in/gm-masum-billah/" target="_blank" rel="noopener">LinkedIn
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <aside class="terminal reveal-hero" style="--d:1s" aria-label="Profile status panel">
+        <div class="terminal-head">
+          <span class="t-dot t-red"></span><span class="t-dot t-yellow"></span><span class="t-dot t-green"></span>
+          <span class="terminal-title">nmc@masum: ~/profile</span>
+          <span class="terminal-live"><i></i>LIVE</span>
+        </div>
+        <div class="terminal-body">
+          <p class="t-line"><span class="t-prompt">$</span> whoami</p>
+          <p class="t-line t-out">GM Masum Billah — Network Engineer</p>
+          <p class="t-line"><span class="t-prompt">$</span> status --current</p>
+          <p class="t-line t-out"><span class="t-ok">●</span> Network Monitoring Center (NMC)</p>
+          <p class="t-line t-out t-dim">Link3 Technologies · Banani, Dhaka</p>
+          <p class="t-line"><span class="t-prompt">$</span> focus</p>
+          <p class="t-line t-out">monitoring · troubleshooting · isp-ops</p>
+          <p class="t-line t-cursor-line"><span class="t-prompt">$</span> <span class="t-typed" id="typedLine"></span><span class="t-caret" aria-hidden="true"></span></p>
+        </div>
+        <div class="terminal-stats">
+          <div class="t-stat">
+            <strong><span data-count="360">0</span></strong>
+            <span>series episodes</span>
+          </div>
+          <div class="t-stat">
+            <strong><span data-count="2">0</span><small>/day</small></strong>
+            <span>posts published</span>
+          </div>
+          <div class="t-stat">
+            <strong><span data-count="4">0</span><small>+ yrs</small></strong>
+            <span>IT &amp; networking</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="hero-side" aria-hidden="true">DHAKA, BANGLADESH — 23.79° N / 90.40° E</div>
+    <a class="scroll-hint" href="#about" aria-label="Scroll down">
+      <span>SCROLL</span><i></i>
+    </a>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Network Monitoring</span><i>◆</i><span>ISP Operations</span><i>◆</i>
+      <span>Routing &amp; Switching</span><i>◆</i><span>Troubleshooting</span><i>◆</i>
+      <span>Fiber / FTTH</span><i>◆</i><span>TCP/IP</span><i>◆</i>
+      <span>OSPF · BGP</span><i>◆</i><span>Network Monitoring</span><i>◆</i>
+      <span>ISP Operations</span><i>◆</i><span>Routing &amp; Switching</span><i>◆</i>
+      <span>Troubleshooting</span><i>◆</i><span>Fiber / FTTH</span><i>◆</i>
+      <span>TCP/IP</span><i>◆</i><span>OSPF · BGP</span><i>◆</i>
+    </div>
+  </div>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about">
+    <div class="section-head reveal">
+      <p class="section-label"><span>01</span> About</p>
+      <h2>The engineer behind<br>the <em>uptime.</em></h2>
+    </div>
+
+    <div class="bento">
+      <article class="card card-photo reveal">
+        <img src="assets/profile.jpg" alt="Portrait of GM Masum Billah" width="150" height="150">
+        <div class="photo-meta">
+          <strong>GM Masum Billah</strong>
+          <span>Network Engineer — NMC</span>
+        </div>
+        <span class="photo-tag">EST. DHAKA</span>
+      </article>
+
+      <article class="card card-bio reveal">
+        <p class="card-kicker">// who I am</p>
+        <p>
+          I'm a <strong>Network Engineer at the Network Monitoring Center (NMC)</strong>
+          of Link3 Technologies in Dhaka. My world is ISP operations — watching the
+          network around the clock, spotting faults before customers feel them, and
+          coordinating with field and core teams until every link is back up.
+        </p>
+        <p>
+          Before Link3, I worked in customer support and field coordination at
+          Triangle Services Ltd, and in IT support at Win International. That path —
+          from fixing one user's PC to monitoring a whole ISP — taught me the same
+          lesson at every scale: <strong>a network is only as good as the people
+          who stay calm when it breaks.</strong>
+        </p>
+        <p>
+          Outside the NMC, I teach. My Bangla series
+          <span class="bangla">“নেটওয়ার্কিং শিখুন ধাপে ধাপে”</span> breaks networking
+          down step by step for beginners, twice a day, every day.
+        </p>
+      </article>
+
+      <article class="card card-focus reveal">
+        <p class="card-kicker">// what I do</p>
+        <ul class="focus-list">
+          <li><span class="focus-icon">◎</span><div><strong>Network Monitoring</strong><small>Watching links, alarms &amp; performance in real time</small></div></li>
+          <li><span class="focus-icon">⚡</span><div><strong>Troubleshooting</strong><small>Isolating faults fast, from last mile to core</small></div></li>
+          <li><span class="focus-icon">⇄</span><div><strong>ISP Operations</strong><small>Escalation &amp; coordination with field/core teams</small></div></li>
+          <li><span class="focus-icon">✎</span><div><strong>Teaching in Bangla</strong><small>Making networking simple for the next engineer</small></div></li>
+        </ul>
+      </article>
+
+      <article class="card card-loc reveal">
+        <p class="card-kicker">// base</p>
+        <p class="loc-city">Dhaka<span>,</span></p>
+        <p class="loc-sub">Bangladesh · Banani</p>
+        <p class="loc-coords">23.7937° N — 90.4066° E</p>
+        <div class="loc-radar" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
+      </article>
+
+      <article class="card card-quote reveal">
+        <p>“A network is only as good as the people who stay calm when it breaks.”</p>
+        <span>— my working rule, every shift</span>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section class="section" id="experience">
+    <div class="section-head reveal">
+      <p class="section-label"><span>02</span> Experience</p>
+      <h2>From IT support<br>to the <em>NMC.</em></h2>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-rail" aria-hidden="true"><div class="timeline-progress" id="timelineProgress"></div></div>
+
+      <article class="job reveal">
+        <div class="job-node is-current" aria-hidden="true"></div>
+        <p class="job-period">May 2026 — Present <span class="job-badge">CURRENT</span></p>
+        <h3>Network Engineer — Network Monitoring Center (NMC)</h3>
+        <p class="job-company">Link3 Technologies Limited <span>· Banani, Dhaka</span></p>
+        <ul class="job-duties">
+          <li>Network monitoring and troubleshooting from the NMC</li>
+          <li>ISP operations support, keeping customers connected</li>
+          <li>Escalation and coordination with field and core teams</li>
+        </ul>
+        <div class="tag-row"><span>Monitoring</span><span>ISP Ops</span><span>Troubleshooting</span><span>Escalation</span></div>
+      </article>
+
+      <article class="job reveal">
+        <div class="job-node" aria-hidden="true"></div>
+        <p class="job-period">May 2025 — May 2026</p>
+        <h3>Deputy Assistant Engineer</h3>
+        <p class="job-company">Triangle Services Ltd</p>
+        <ul class="job-duties">
+          <li>Customer support and field coordination for network services</li>
+        </ul>
+        <div class="tag-row"><span>Customer Support</span><span>Field Coordination</span></div>
+      </article>
+
+      <article class="job reveal">
+        <div class="job-node" aria-hidden="true"></div>
+        <p class="job-period">Feb 2022 — May 2025</p>
+        <h3>IT Support</h3>
+        <p class="job-company">Win International</p>
+        <ul class="job-duties">
+          <li>IT support, hardware troubleshooting and user support</li>
+        </ul>
+        <div class="tag-row"><span>IT Support</span><span>Hardware</span><span>User Support</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="section" id="skills">
+    <div class="section-head reveal">
+      <p class="section-label"><span>03</span> Skills</p>
+      <h2>Tools of<br>the <em>trade.</em></h2>
+    </div>
+
+    <div class="skills-core reveal">
+      <span>Networking</span><span>TCP/IP</span><span>Routing &amp; Switching</span>
+      <span>Network Troubleshooting</span><span>Network Monitoring</span><span>ISP Operations</span>
+    </div>
+
+    <div class="skills-grid">
+      <article class="skill-card reveal"><h3>Switching &amp; LAN</h3><p>VLAN · STP · EtherChannel · Port Security</p></article>
+      <article class="skill-card reveal"><h3>Routing</h3><p>Static Routing · OSPF · BGP fundamentals</p></article>
+      <article class="skill-card reveal"><h3>Network Services</h3><p>DHCP · DNS · NAT/PAT · NTP · SNMP</p></article>
+      <article class="skill-card reveal"><h3>Security &amp; Access</h3><p>ACL · SSH · VPN · AAA basics</p></article>
+      <article class="skill-card reveal"><h3>Wireless</h3><p>Wi-Fi deployment · RF basics · roaming</p></article>
+      <article class="skill-card reveal"><h3>Fiber &amp; Optical</h3><p>Fiber/FTTH · OLT &amp; ONU · SFP modules · optical levels</p></article>
+    </div>
+  </section>
+
+  <!-- ============ SERIES HIGHLIGHT ============ -->
+  <section class="series">
+    <div class="series-inner reveal">
+      <p class="section-label light"><span>★</span> Signature Series</p>
+      <h2 class="bangla series-title">নেটওয়ার্কিং শিখুন<br>ধাপে ধাপে</h2>
+      <p class="series-sub">
+        A 6-month Bangla learning series on LinkedIn — networking explained step by step,
+        in the language beginners actually think in. Two episodes a day, every day,
+        so learners always know when the next lesson drops.
+      </p>
+      <div class="series-stats">
+        <div><strong><span data-count="360">0</span></strong><span>episodes</span></div>
+        <div><strong><span data-count="2">0</span><small>× daily</small></strong><span>4:50 PM &amp; 10:00 PM</span></div>
+        <div><strong><span data-count="6">0</span><small> months</small></strong><span>full journey</span></div>
+      </div>
+      <a class="btn btn-light magnetic" href="https://www.linkedin.com/in/gm-masum-billah/" target="_blank" rel="noopener">Follow the series on LinkedIn
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+    <div class="series-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="section" id="projects">
+    <div class="section-head reveal">
+      <p class="section-label"><span>04</span> Projects</p>
+      <h2>Built, shipped,<br><em>running.</em></h2>
+    </div>
+
+    <div class="projects">
+      <article class="project-card reveal">
+        <div class="project-visual visual-series" aria-hidden="true">
+          <span class="pv-episode">EP. 001 → 360</span>
+          <span class="pv-bangla bangla">নেটওয়ার্কিং<br>শিখুন ধাপে ধাপে</span>
+          <span class="pv-schedule">16:50 · 22:00 — DAILY</span>
+        </div>
+        <div class="project-body">
+          <p class="project-index">P.01 — Content / Education</p>
+          <h3>Bangla Networking Series</h3>
+          <p>
+            360 detailed episodes teaching networking from zero to advanced —
+            OSI, subnetting, VLANs, OSPF, BGP, security, automation and career
+            guidance — written in natural Bangla with real-life examples,
+            interview points and a teaser that keeps learners coming back.
+          </p>
+          <div class="tag-row"><span>LinkedIn</span><span>Bangla</span><span>360 Episodes</span><span>2× Daily</span></div>
+          <a class="project-link" href="https://www.linkedin.com/in/gm-masum-billah/" target="_blank" rel="noopener">View on LinkedIn
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-visual visual-store" aria-hidden="true">
+          <span class="pv-episode">BANANI ⇄ GULSHAN</span>
+          <span class="pv-store">STORE<br>MANAGEMENT</span>
+          <span class="pv-schedule">BNOC · NGNC · NMC</span>
+          <span class="pv-scan"></span>
+        </div>
+        <div class="project-body">
+          <p class="project-index">P.02 — Web App / Operations</p>
+          <h3>Store Management System</h3>
+          <p>
+            A live web app tracking network devices — switches, routers, OLTs,
+            SFPs and patch cords — across Banani and Gulshan stores. Team-based
+            stock, request &amp; approval flows, transfers, and phone-camera
+            barcode/QR plus label scanning that auto-fills device details.
+          </p>
+          <div class="tag-row"><span>Next.js</span><span>Neon Postgres</span><span>Vercel</span><span>QR / Barcode Scan</span></div>
+          <a class="project-link" href="https://store-management-mu-ten.vercel.app" target="_blank" rel="noopener">Open live site
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact">
+    <p class="section-label reveal"><span>05</span> Contact</p>
+    <h2 class="contact-title reveal">LET'S<br><em>CONNECT</em></h2>
+    <p class="contact-sub reveal">
+      Network engineers, ISP professionals and learners — my inbox is open.
+      The fastest way to reach me is LinkedIn.
+    </p>
+    <div class="socials reveal">
+      <a class="social-btn magnetic" href="https://www.linkedin.com/in/gm-masum-billah/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.24 8.16h4.52V23H.24zM8.34 8.16h4.33v2.03h.06c.6-1.14 2.08-2.34 4.28-2.34 4.58 0 5.42 3.01 5.42 6.92V23h-4.52v-7.23c0-1.72-.03-3.94-2.4-3.94-2.4 0-2.77 1.87-2.77 3.81V23H8.34z"/></svg>
+        LinkedIn</a>
+      <a class="social-btn magnetic" href="https://github.com/gmmasumbillah" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 1.27.41.36.78 1.06 0 .77-.01 1.39-.01 1.58 0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+        GitHub</a>
+      <a class="social-btn magnetic" href="https://facebook.com/gmdmasumbillah" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M24 12.07C24 5.45 18.63.07 12 .07S0 5.45 0 12.07c0 5.99 4.39 10.95 10.13 11.86v-8.39H7.08v-3.47h3.05V9.43c0-3.01 1.79-4.67 4.53-4.67 1.31 0 2.68.24 2.68.24v2.95h-1.51c-1.49 0-1.95.92-1.95 1.87v2.25h3.32l-.53 3.47h-2.79v8.39C19.61 23.02 24 18.06 24 12.07z"/></svg>
+        Facebook</a>
+      <a class="social-btn magnetic" href="https://instagram.com/gm.masum.billah" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.16c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85C2.38 3.92 3.9 2.38 7.15 2.23 8.42 2.17 8.8 2.16 12 2.16zM12 0C8.74 0 8.33.01 7.05.07 2.7.27.27 2.69.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.2 4.36 2.62 6.78 6.98 6.98C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c4.35-.2 6.78-2.62 6.98-6.98.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95C23.73 2.7 21.31.27 16.95.07 15.67.01 15.26 0 12 0zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84zM12 16a4 4 0 1 1 4-4 4 4 0 0 1-4 4zm7.85-10.4a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0z"/></svg>
+        Instagram</a>
+      <a class="social-btn magnetic" href="https://www.threads.net/@gm_masum_billah" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.19 1.6c2.9 0 5.35.99 7.16 2.9 1.67 1.76 2.58 4.26 2.65 7.3-.01 2.2-.59 4.13-1.72 5.73-1.15 1.64-2.79 2.87-4.83 3.6-1.22.44-2.56.66-4 .66-1.87 0-3.62-.4-5.12-1.19-1.46-.77-2.6-1.87-3.35-3.26C2.2 16.02 1.83 14.35 1.85 12.4c.02-2.17.55-4.13 1.57-5.82C4.4 4.97 5.82 3.7 7.6 2.89 9.02 2.24 10.56 1.9 12.19 1.6zm-.08 2.05c-1.35.26-2.63.55-3.83 1.09-1.44.66-2.58 1.68-3.36 3.02-.83 1.42-1.27 3.06-1.29 4.9-.02 1.62.29 3.02.91 4.2.6 1.14 1.52 2.04 2.71 2.67 1.24.66 2.72.99 4.3.99 1.2 0 2.3-.18 3.31-.54 1.66-.6 2.98-1.58 3.9-2.9.9-1.29 1.37-2.86 1.38-4.65-.06-2.54-.79-4.59-2.14-6.01-1.43-1.5-3.4-2.29-5.79-2.29h-.1zm1.93 9.53c-.2.65-.55 1.2-1.03 1.63-.49.44-1.1.71-1.8.8-.16.02-.33.03-.5.03-1.03 0-1.95-.38-2.64-1.08-.68-.7-1.06-1.63-1.08-2.68-.01-.83.21-1.6.63-2.24.4-.6.97-1.07 1.66-1.36.6-.25 1.26-.38 1.96-.38.28 0 .56.02.84.06l.09-1.05c-.3-.04-.6-.06-.9-.06-1.02 0-1.98.23-2.83.67-.9.47-1.63 1.16-2.14 2.03-.52.89-.79 1.93-.78 3.05.01 1.34.43 2.52 1.23 3.45.82.95 1.96 1.49 3.28 1.56.22.01.44.01.65-.01 1.05-.08 1.98-.45 2.72-1.08.72-.61 1.23-1.42 1.5-2.38l.14-.56zm-1.24-2.44c-.24-.03-.48-.05-.72-.05-.47 0-.92.08-1.32.24-.42.17-.76.43-1 .77-.25.35-.38.78-.37 1.25.01.62.23 1.16.62 1.56.4.4.94.62 1.55.62.12 0 .24-.01.36-.03.44-.06.82-.22 1.12-.49.3-.26.52-.61.65-1.02l.36-2.79-.25-.06z"/></svg>
+        Threads</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>© <span id="year">2026</span> GM Masum Billah — Network Engineer, Network Monitoring Center (NMC)</p>
+  <p class="footer-mono">status: <span class="t-ok">●</span> all systems monitored · Dhaka, Bangladesh</p>
+  <a href="#top" class="back-top">Back to top ↑</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
