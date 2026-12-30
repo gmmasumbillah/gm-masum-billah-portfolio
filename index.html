@@ -8,6 +8,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Noto+Sans+Bengali:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="assets/logo-icon-512.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -16,7 +19,7 @@
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="GM Masum Billah — back to top">
-        <span class="brand-mark" aria-hidden="true">GM</span>
+        <img class="brand-logo" src="assets/logo-metallic-transparent.png" alt="" width="700" height="398" aria-hidden="true">
         <span class="brand-name">GM Masum Billah</span>
       </a>
 
@@ -42,6 +45,7 @@
       <div class="hero-pattern" aria-hidden="true"></div>
       <div class="container hero-grid">
         <div class="hero-text reveal">
+          <img class="hero-logo" src="assets/logo-metallic-transparent.png" alt="GM logo" width="700" height="398">
           <p class="hero-hello"><span class="wave" aria-hidden="true">👋</span> Hello, I&rsquo;m</p>
           <h1>GM Masum Billah</h1>
           <p class="hero-title">Network Engineer — Network Monitoring Center (NMC)<br>
@@ -344,50 +348,50 @@
         <h2 class="section-title reveal">A few moments</h2>
         <p class="section-lead reveal">Work, travel and everyday life — click any photo to see it bigger.</p>
 
-        <div class="gallery-grid reveal">
+        <div class="gallery-grid gallery-collapsed reveal" id="galleryGrid">
           <button type="button" class="gallery-item" data-caption="Pencil sketch portrait" aria-label="View photo: Pencil sketch portrait">
             <img src="assets/gallery-1.jpg" alt="Pencil sketch portrait of GM Masum Billah with a pencil beside the drawing" width="863" height="874" loading="lazy">
             <span class="gallery-caption">Pencil sketch portrait</span>
           </button>
+          <button type="button" class="gallery-item" data-caption="Proudly Bangladeshi" aria-label="View photo: Proudly Bangladeshi">
+            <img src="assets/gallery-2.jpg" alt="GM Masum Billah standing in front of a wall painted with the flag of Bangladesh" width="970" height="1200" loading="lazy">
+            <span class="gallery-caption">Proudly Bangladeshi</span>
+          </button>
+          <button type="button" class="gallery-item" data-caption="Ahsan Manzil, Dhaka" aria-label="View photo: Ahsan Manzil, Dhaka">
+            <img src="assets/gallery-3.jpg" alt="GM Masum Billah taking a selfie in front of Ahsan Manzil, the pink palace in Dhaka" width="1200" height="900" loading="lazy">
+            <span class="gallery-caption">Ahsan Manzil, Dhaka</span>
+          </button>
+          <button type="button" class="gallery-item" data-caption="Among the rocks" aria-label="View photo: Among the rocks">
+            <img src="assets/gallery-4.jpg" alt="GM Masum Billah in a blazer and sunglasses standing among large rocks" width="720" height="884" loading="lazy">
+            <span class="gallery-caption">Among the rocks</span>
+          </button>
           <button type="button" class="gallery-item" data-caption="At the Network Monitoring Center" aria-label="View photo: At the Network Monitoring Center">
-            <img src="assets/gallery-2.jpg" alt="GM Masum Billah working at his desk with a headset in the office" width="992" height="1200" loading="lazy">
+            <img src="assets/gallery-5.jpg" alt="GM Masum Billah working at his desk with a headset in the office" width="992" height="1200" loading="lazy">
             <span class="gallery-caption">At the Network Monitoring Center</span>
           </button>
           <button type="button" class="gallery-item" data-caption="Evening lights" aria-label="View photo: Evening lights">
-            <img src="assets/gallery-3.jpg" alt="GM Masum Billah in a black shirt smiling in front of evening lights" width="900" height="1200" loading="lazy">
+            <img src="assets/gallery-6.jpg" alt="GM Masum Billah in a black shirt smiling in front of evening lights" width="900" height="1200" loading="lazy">
             <span class="gallery-caption">Evening lights</span>
           </button>
-          <button type="button" class="gallery-item" data-caption="Proudly Bangladeshi" aria-label="View photo: Proudly Bangladeshi">
-            <img src="assets/gallery-4.jpg" alt="GM Masum Billah standing in front of a wall painted with the flag of Bangladesh" width="970" height="1200" loading="lazy">
-            <span class="gallery-caption">Proudly Bangladeshi</span>
-          </button>
-          <button type="button" class="gallery-item" data-caption="Among the rocks" aria-label="View photo: Among the rocks">
-            <img src="assets/gallery-5.jpg" alt="GM Masum Billah in a blazer and sunglasses standing among large rocks" width="720" height="884" loading="lazy">
-            <span class="gallery-caption">Among the rocks</span>
-          </button>
           <button type="button" class="gallery-item" data-caption="A day at the mall" aria-label="View photo: A day at the mall">
-            <img src="assets/gallery-6.jpg" alt="GM Masum Billah smiling inside a shopping mall" width="715" height="953" loading="lazy">
+            <img src="assets/gallery-7.jpg" alt="GM Masum Billah smiling inside a shopping mall" width="715" height="953" loading="lazy">
             <span class="gallery-caption">A day at the mall</span>
           </button>
           <button type="button" class="gallery-item" data-caption="Out in the sun" aria-label="View photo: Out in the sun">
-            <img src="assets/gallery-7.jpg" alt="Portrait of GM Masum Billah in a white t-shirt and sunglasses outdoors" width="715" height="536" loading="lazy">
+            <img src="assets/gallery-8.jpg" alt="Portrait of GM Masum Billah in a white t-shirt and sunglasses outdoors" width="715" height="536" loading="lazy">
             <span class="gallery-caption">Out in the sun</span>
           </button>
           <button type="button" class="gallery-item" data-caption="Portrait" aria-label="View photo: Portrait">
-            <img src="assets/gallery-8.jpg" alt="Portrait of GM Masum Billah in a blue shirt and sunglasses" width="715" height="721" loading="lazy">
+            <img src="assets/gallery-9.jpg" alt="Portrait of GM Masum Billah in a blue shirt and sunglasses" width="715" height="721" loading="lazy">
             <span class="gallery-caption">Portrait</span>
           </button>
           <button type="button" class="gallery-item" data-caption="Sketch in nature" aria-label="View photo: Sketch in nature">
-            <img src="assets/gallery-9.jpg" alt="Pencil sketch portrait of GM Masum Billah in sunglasses with trees and birds" width="1200" height="450" loading="lazy">
+            <img src="assets/gallery-10.jpg" alt="Pencil sketch portrait of GM Masum Billah in sunglasses with trees and birds" width="1200" height="450" loading="lazy">
             <span class="gallery-caption">Sketch in nature</span>
           </button>
           <button type="button" class="gallery-item" data-caption="With friends" aria-label="View photo: With friends">
-            <img src="assets/gallery-10.jpg" alt="GM Masum Billah taking a night selfie outdoors with three friends" width="1080" height="810" loading="lazy">
+            <img src="assets/gallery-11.jpg" alt="GM Masum Billah taking a night selfie outdoors with three friends" width="1080" height="810" loading="lazy">
             <span class="gallery-caption">With friends</span>
-          </button>
-          <button type="button" class="gallery-item" data-caption="Ahsan Manzil, Dhaka" aria-label="View photo: Ahsan Manzil, Dhaka">
-            <img src="assets/gallery-11.jpg" alt="GM Masum Billah taking a selfie in front of Ahsan Manzil, the pink palace in Dhaka" width="1200" height="900" loading="lazy">
-            <span class="gallery-caption">Ahsan Manzil, Dhaka</span>
           </button>
           <button type="button" class="gallery-item" data-caption="Colors of the market" aria-label="View photo: Colors of the market">
             <img src="assets/gallery-12.jpg" alt="GM Masum Billah in front of colorful bangles at a market shop" width="1200" height="901" loading="lazy">
@@ -410,12 +414,21 @@
             <span class="gallery-caption">Baitul Mukarram</span>
           </button>
         </div>
+
+        <div class="gallery-more-wrap">
+          <button type="button" class="gallery-more-button" id="galleryMoreButton" aria-expanded="false" aria-controls="galleryGrid">
+            <span id="galleryMoreLabel">Show more photos</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg>
+          </button>
+        </div>
+        <noscript><style>.gallery-collapsed .gallery-item:nth-child(n+5){display:block}.gallery-more-wrap{display:none}</style></noscript>
       </div>
     </section>
 
     <!-- ===== Contact ===== -->
     <section class="contact" id="contact">
       <div class="container contact-inner reveal">
+        <img class="contact-logo" src="assets/logo-metallic-full-transparent.png" alt="GM Masum Billah logo" width="760" height="451" loading="lazy">
         <p class="section-eyebrow eyebrow-light">Contact</p>
         <h2>Let&rsquo;s connect</h2>
         <p class="contact-text">
@@ -451,7 +464,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© <span id="year">2026</span> GM Masum Billah — Network Engineer, Network Monitoring Center (NMC)</p>
+      <p class="footer-brand"><img class="footer-logo" src="assets/logo-metallic-transparent.png" alt="" width="700" height="398" aria-hidden="true"><span>© <span id="year">2026</span> GM Masum Billah — Network Engineer, Network Monitoring Center (NMC)</span></p>
       <a href="#top">Back to top ↑</a>
     </div>
   </footer>

@@ -69,6 +69,25 @@ document.documentElement.classList.add("js");
     sections.forEach(function (s) { sectionObserver.observe(s); });
   }
 
+  // Gallery show more / fewer (first 3 visible, rest on demand)
+  var galleryGrid = document.getElementById("galleryGrid");
+  var galleryMoreButton = document.getElementById("galleryMoreButton");
+  var galleryMoreLabel = document.getElementById("galleryMoreLabel");
+  if (galleryGrid && galleryMoreButton && galleryMoreLabel) {
+    galleryMoreButton.addEventListener("click", function () {
+      var expanded = galleryGrid.classList.toggle("gallery-collapsed") === false;
+      galleryMoreButton.setAttribute("aria-expanded", expanded ? "true" : "false");
+      galleryMoreLabel.textContent = expanded ? "Show fewer photos" : "Show more photos";
+      var items = galleryGrid.querySelectorAll(".gallery-item");
+      items.forEach(function (item, i) {
+        if (i >= 4) item.classList.toggle("gallery-revealed", expanded);
+      });
+      if (!expanded) {
+        document.getElementById("gallery").scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "start" });
+      }
+    });
+  }
+
   // Gallery lightbox
   var galleryItems = Array.prototype.slice.call(document.querySelectorAll(".gallery-item"));
   var lightbox = document.getElementById("lightbox");
