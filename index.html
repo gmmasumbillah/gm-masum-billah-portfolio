@@ -32,7 +32,7 @@
         <a href="#experience">Experience</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
-        <a href="#gallery">Gallery</a>
+        <button type="button" class="nav-gallery" id="galleryToggle" aria-expanded="false" aria-controls="gallery">Gallery</button>
         <a href="#contact">Contact</a>
         <a class="nav-cta" href="https://www.linkedin.com/in/gm-masum-billah/" target="_blank" rel="noopener">LinkedIn</a>
       </nav>
@@ -42,11 +42,9 @@
   <main>
     <!-- ===== Hero ===== -->
     <section class="hero">
-      <div class="hero-pattern" aria-hidden="true"></div>
       <div class="container hero-grid">
-        <div class="hero-text reveal">
-          <img class="hero-logo" src="assets/logo-metallic-transparent.png" alt="GM logo" width="700" height="398">
-          <p class="hero-hello"><span class="wave" aria-hidden="true">👋</span> Hello, I&rsquo;m</p>
+        <div class="hero-text">
+          <p class="hero-hello">Hello, I&rsquo;m</p>
           <h1>GM Masum Billah</h1>
           <p class="hero-title">Network Engineer — Network Monitoring Center (NMC)<br>
             <span>Link3 Technologies, Dhaka</span>
@@ -62,13 +60,13 @@
             <a class="button button-outline" href="https://www.linkedin.com/in/gm-masum-billah/" target="_blank" rel="noopener">Connect on LinkedIn</a>
           </div>
           <ul class="hero-facts">
-            <li>📍 Dhaka, Bangladesh</li>
-            <li>🛠️ 4+ years in IT &amp; networking</li>
-            <li>🎓 Teaching in Bangla, twice a day</li>
+            <li>Dhaka, Bangladesh</li>
+            <li>4+ years in IT &amp; networking</li>
+            <li>Teaching in Bangla, twice a day</li>
           </ul>
         </div>
 
-        <div class="hero-photo reveal">
+        <div class="hero-photo">
           <div class="photo-card">
             <img src="assets/profile.jpg" alt="Portrait of GM Masum Billah" width="700" height="700">
             <div class="photo-caption">
@@ -76,13 +74,11 @@
               <span>Network Engineer · NMC, Link3</span>
             </div>
           </div>
-          <span class="photo-chip chip-one">🌐 Network Monitoring</span>
-          <span class="photo-chip chip-two">🇧🇩 Teaching in Bangla</span>
         </div>
       </div>
 
       <div class="container">
-        <dl class="stats reveal">
+        <dl class="stats">
           <div>
             <dt>4+ years</dt>
             <dd>Experience in IT &amp; networking</dd>
@@ -106,11 +102,11 @@
     <!-- ===== About ===== -->
     <section class="section" id="about">
       <div class="container">
-        <p class="section-eyebrow reveal">About me</p>
-        <h2 class="section-title reveal">A simple story: I fix networks,<br>and I teach others to do the same.</h2>
+        <p class="section-eyebrow">About me</p>
+        <h2 class="section-title">A simple story: I fix networks,<br>and I teach others to do the same.</h2>
 
         <div class="about-grid">
-          <div class="about-text reveal">
+          <div class="about-text">
             <p>
               I&rsquo;m Masum, a network engineer from Bangladesh. I started my career
               in IT support — fixing computers and helping users one desk at a time.
@@ -135,18 +131,15 @@
           </div>
 
           <div class="about-cards">
-            <article class="value-card reveal">
-              <span class="value-icon" aria-hidden="true">🧭</span>
+            <article class="value-card">
               <h3>Calm under pressure</h3>
               <p>Networks break at the worst times. I find the fault step by step instead of panicking.</p>
             </article>
-            <article class="value-card reveal">
-              <span class="value-icon" aria-hidden="true">📚</span>
+            <article class="value-card">
               <h3>Always learning</h3>
               <p>From IT support to the NMC — every role taught me something new about how networks really work.</p>
             </article>
-            <article class="value-card reveal">
-              <span class="value-icon" aria-hidden="true">🤝</span>
+            <article class="value-card">
               <h3>Teaching others</h3>
               <p>Knowledge grows when it is shared. That is why I publish free Bangla lessons every single day.</p>
             </article>
@@ -158,12 +151,12 @@
     <!-- ===== Experience ===== -->
     <section class="section section-alt" id="experience">
       <div class="container">
-        <p class="section-eyebrow reveal">Experience</p>
-        <h2 class="section-title reveal">Where I have worked</h2>
-        <p class="section-lead reveal">Three roles, one direction: from helping one user at a time to keeping a whole ISP network running.</p>
+        <p class="section-eyebrow">Experience</p>
+        <h2 class="section-title">Where I have worked</h2>
+        <p class="section-lead">Three roles, one direction: from helping one user at a time to keeping a whole ISP network running.</p>
 
         <ol class="timeline">
-          <li class="job reveal">
+          <li class="job">
             <span class="job-dot" aria-hidden="true"></span>
             <div class="job-card">
               <div class="job-head">
@@ -181,7 +174,7 @@
             </div>
           </li>
 
-          <li class="job reveal">
+          <li class="job">
             <span class="job-dot" aria-hidden="true"></span>
             <div class="job-card">
               <div class="job-head">
@@ -198,7 +191,7 @@
             </div>
           </li>
 
-          <li class="job reveal">
+          <li class="job">
             <span class="job-dot" aria-hidden="true"></span>
             <div class="job-card">
               <div class="job-head">
@@ -221,13 +214,12 @@
     <!-- ===== Skills ===== -->
     <section class="section" id="skills">
       <div class="container">
-        <p class="section-eyebrow reveal">Skills</p>
-        <h2 class="section-title reveal">What I work with</h2>
-        <p class="section-lead reveal">The tools and technologies I use to monitor, troubleshoot and teach networking.</p>
+        <p class="section-eyebrow">Skills</p>
+        <h2 class="section-title">What I work with</h2>
+        <p class="section-lead">The tools and technologies I use to monitor, troubleshoot and teach networking.</p>
 
         <div class="skills-grid">
-          <article class="skill-card reveal">
-            <span class="skill-icon" aria-hidden="true">🌐</span>
+          <article class="skill-card">
             <h3>Core Networking</h3>
             <p>How networks are built and how data finds its way.</p>
             <ul class="tag-list">
@@ -236,8 +228,7 @@
             </ul>
           </article>
 
-          <article class="skill-card reveal">
-            <span class="skill-icon" aria-hidden="true">🧩</span>
+          <article class="skill-card">
             <h3>Network Services</h3>
             <p>The everyday services that keep users online.</p>
             <ul class="tag-list">
@@ -245,8 +236,7 @@
             </ul>
           </article>
 
-          <article class="skill-card reveal">
-            <span class="skill-icon" aria-hidden="true">📡</span>
+          <article class="skill-card">
             <h3>Operations &amp; Monitoring</h3>
             <p>Watching the network and fixing faults fast.</p>
             <ul class="tag-list">
@@ -254,8 +244,7 @@
             </ul>
           </article>
 
-          <article class="skill-card reveal">
-            <span class="skill-icon" aria-hidden="true">🔦</span>
+          <article class="skill-card">
             <h3>Wireless &amp; Fiber</h3>
             <p>From Wi-Fi to the fiber that reaches your home.</p>
             <ul class="tag-list">
@@ -269,12 +258,12 @@
     <!-- ===== Projects ===== -->
     <section class="section section-alt" id="projects">
       <div class="container">
-        <p class="section-eyebrow reveal">Projects</p>
-        <h2 class="section-title reveal">Things I have built</h2>
-        <p class="section-lead reveal">Real projects that people use today — click any card to open it live.</p>
+        <p class="section-eyebrow">Projects</p>
+        <h2 class="section-title">Things I have built</h2>
+        <p class="section-lead">Real projects that people use today — click any card to open it live.</p>
 
         <div class="projects-grid">
-          <article class="project-card reveal">
+          <article class="project-card">
             <div class="project-banner banner-series">
               <span class="banner-label">LinkedIn Series</span>
               <span class="banner-big bangla">নেটওয়ার্কিং শিখুন<br>ধাপে ধাপে</span>
@@ -296,7 +285,7 @@
             </div>
           </article>
 
-          <article class="project-card reveal">
+          <article class="project-card">
             <div class="project-banner banner-store">
               <span class="banner-label">Web App</span>
               <span class="banner-big">Store<br>Management</span>
@@ -317,7 +306,7 @@
             </div>
           </article>
 
-          <article class="project-card reveal">
+          <article class="project-card">
             <div class="project-banner banner-opti">
               <span class="banner-label">Web App · NOC Tools</span>
               <span class="banner-big">OptiSpec<br>Pro</span>
@@ -337,7 +326,7 @@
               <a class="button button-primary button-block" href="https://optispec-pro.vercel.app" target="_blank" rel="noopener">Open Live Site</a>
             </div>
           </article>
-          <article class="project-card reveal">
+          <article class="project-card">
             <div class="project-banner banner-bcs">
               <span class="banner-label">Android App · Education</span>
               <span class="banner-big">BCS<br>Target</span>
@@ -364,13 +353,13 @@
     </section>
 
     <!-- ===== Gallery ===== -->
-    <section class="section" id="gallery">
+    <section class="section gallery-section" id="gallery" hidden>
       <div class="container">
-        <p class="section-eyebrow reveal">Gallery</p>
-        <h2 class="section-title reveal">A few moments</h2>
-        <p class="section-lead reveal">Work, travel and everyday life — click any photo to see it bigger.</p>
+        <p class="section-eyebrow">Gallery</p>
+        <h2 class="section-title">A few moments</h2>
+        <p class="section-lead">Work, travel and everyday life — click any photo to see it bigger.</p>
 
-        <div class="gallery-grid gallery-collapsed reveal" id="galleryGrid">
+        <div class="gallery-grid" id="galleryGrid">
           <button type="button" class="gallery-item" data-caption="Pencil sketch portrait" aria-label="View photo: Pencil sketch portrait">
             <img src="assets/gallery-1.jpg" alt="Pencil sketch portrait of GM Masum Billah with a pencil beside the drawing" width="863" height="874" loading="lazy">
             <span class="gallery-caption">Pencil sketch portrait</span>
@@ -436,21 +425,12 @@
             <span class="gallery-caption">Baitul Mukarram</span>
           </button>
         </div>
-
-        <div class="gallery-more-wrap">
-          <button type="button" class="gallery-more-button" id="galleryMoreButton" aria-expanded="false" aria-controls="galleryGrid">
-            <span id="galleryMoreLabel">Show more photos</span>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg>
-          </button>
-        </div>
-        <noscript><style>.gallery-collapsed .gallery-item:nth-child(n+5){display:block}.gallery-more-wrap{display:none}</style></noscript>
       </div>
     </section>
 
     <!-- ===== Contact ===== -->
     <section class="contact" id="contact">
-      <div class="container contact-inner reveal">
-        <img class="contact-logo" src="assets/logo-metallic-full-transparent.png" alt="GM Masum Billah logo" width="760" height="451" loading="lazy">
+      <div class="container contact-inner">
         <p class="section-eyebrow eyebrow-light">Contact</p>
         <h2>Let&rsquo;s connect</h2>
         <p class="contact-text">

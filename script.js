@@ -29,23 +29,6 @@ document.documentElement.classList.add("js");
     });
   }
 
-  // Gentle reveal on scroll
-  var revealEls = document.querySelectorAll(".reveal");
-  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (reduced || !("IntersectionObserver" in window)) {
-    revealEls.forEach(function (el) { el.classList.add("visible"); });
-  } else {
-    var revealObserver = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-          revealObserver.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
-    revealEls.forEach(function (el) { revealObserver.observe(el); });
-  }
-
   // Highlight the nav link for the section in view
   var sections = ["about", "experience", "skills", "projects", "gallery", "contact"]
     .map(function (id) { return document.getElementById(id); })
@@ -69,22 +52,17 @@ document.documentElement.classList.add("js");
     sections.forEach(function (s) { sectionObserver.observe(s); });
   }
 
-  // Gallery show more / fewer (first 3 visible, rest on demand)
-  var galleryGrid = document.getElementById("galleryGrid");
-  var galleryMoreButton = document.getElementById("galleryMoreButton");
-  var galleryMoreLabel = document.getElementById("galleryMoreLabel");
-  if (galleryGrid && galleryMoreButton && galleryMoreLabel) {
-    galleryMoreButton.addEventListener("click", function () {
-      var expanded = galleryGrid.classList.toggle("gallery-collapsed") === false;
-      galleryMoreButton.setAttribute("aria-expanded", expanded ? "true" : "false");
-      galleryMoreLabel.textContent = expanded ? "Show fewer photos" : "Show more photos";
-      var items = galleryGrid.querySelectorAll(".gallery-item");
-      items.forEach(function (item, i) {
-        if (i >= 4) item.classList.toggle("gallery-revealed", expanded);
-      });
-      if (!expanded) {
-        document.getElementById("gallery").scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "start" });
-      }
+  // Gallery: hidden until Gallery in top navigation is clicked
+  var gallerySection = document.getElementById("gallery");
+  var galleryToggle = document.getElementById("galleryToggle");
+  if (gallerySection && galleryToggle) {
+    if (new URLSearchParams(location.search).get("gallery")==="1"){gallerySection.hidden=false;galleryToggle.setAttribute("aria-expanded","true");galleryToggle.classList.add("active");setTimeout(function(){gallerySection.scrollIntoView();},50);}
+    galleryToggle.addEventListener("click", function () {
+      var willShow = gallerySection.hidden;
+      gallerySection.hidden = !willShow;
+      galleryToggle.setAttribute("aria-expanded", willShow ? "true" : "false");
+      galleryToggle.classList.toggle("active", willShow);
+      if (willShow) gallerySection.scrollIntoView({ behavior: "smooth", block: "start" });
     });
   }
 
