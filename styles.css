@@ -820,3 +820,9 @@ html{scroll-behavior:smooth}
 .banner-bcs{background:#006a4e}
 .contact{background:var(--navy)}
 @media(max-width:820px){.nav-gallery{text-align:left;width:100%;padding:12px 4px}}
+
+/* GM thin minimal typography logo */
+.gm-logo{display:inline-flex;align-items:center;gap:7px;flex:none;height:44px;padding:0 16px;border:1px solid #9fb3c8;border-radius:999px;color:var(--navy);font-family:var(--font-head);font-size:1.25rem;font-weight:300;letter-spacing:.04em;line-height:1;background:#fff}
+.gm-sep{color:#c9a227;font-weight:300}
+.gm-logo-footer{height:38px;padding:0 13px;font-size:1.05rem;background:transparent;border-color:rgba(255,255,255,.45);color:#fff}
+@media(max-width:820px){.gm-logo{height:40px;padding:0 13px;font-size:1.1rem}}
